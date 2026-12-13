@@ -1,0 +1,3 @@
+{ "id": "stadium-rectifier", "name": "Stadium Rectifier", "author": "DoctorDisco92", "repo": "DoctorDisco92/stadium-rectifier",
+  "kind": "effect", "style": "distortion", "tags": ["amp-sim", "guitar", "gate", "compressor", "chorus", "reverb"], "license": "MIT",
+  "summary": "High-gain guitar amp effect: noise gate, compressor, triple gain stage, tone stack, speaker cab, chorus, echo and reverb. Original DSP, not a model of any product. Akai MPC Plugin SDK; needs MPC OS 3.10.1 or later." }
