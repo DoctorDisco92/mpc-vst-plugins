@@ -1,0 +1,12 @@
+{
+  "id": "stadium-drive",
+  "name": "Stadium Drive",
+  "author": "DoctorDisco92",
+  "repo": "DoctorDisco92/stadium-rectifier",
+  "kind": "effect",
+  "license": "MIT",
+  "summary": "High-gain stadium-rock guitar effect with original DSP: gate, compressor, triple gain stage, cab, chorus, echo with a tape-style Halo mode, reverb and a strobe tuner. 5 programs. Requires MPC OS 3.10.1 or later.",
+  "style": "multi-fx",
+  "tags": ["guitar", "amp-sim", "distortion", "tuner", "delay", "reverb"],
+  "min_os": "3.10.1"
+}
