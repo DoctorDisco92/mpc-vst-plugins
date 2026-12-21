@@ -5,7 +5,7 @@
   "repo": "DoctorDisco92/metalguy",
   "kind": "effect",
   "license": "MIT",
-  "summary": "Guitar insert in the style of a Rockman X100: Dirty (Cut, Aggression) and Clean amps with own tone controls and gate, 4x12 cab, Hi-Z boost, plus an FX rack: compressor, Boost, octaver, X100 style chorus, Time delay and Space reverb (Nocturne, Gated, Tera). Amp head page, animated character. Tried on an MPC Key 37.",
+  "summary": "Guitar insert in the style of a Rockman X100: Dirty (Cut, Aggression) and Clean amps with own tone controls and gate, 4x12 cab, Hi-Z boost, plus an FX rack: compressor, Boost, octaver, chorus, Time delay (Halo, Crystal), Space reverb (Nocturne, Plate, Tera) and a Vibe radio/vinyl filter. Amp head page, animated character.",
   "style": "multi-fx",
   "tags": [
     "amp-sim",
@@ -16,5 +16,5 @@
     "reverb",
     "delay"
   ],
-  "screenshot": "https://raw.githubusercontent.com/DoctorDisco92/metalguy/7df4ed5ea4bd4a98e0d3bbc9f8b69f6a77ff6a87/docs/screenshot.png"
+  "screenshot": "https://raw.githubusercontent.com/DoctorDisco92/metalguy/ccc4e06e8285d466d15b7b0e18c7e7d768f33a63/docs/screenshot.png"
 }
